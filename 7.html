@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Node Registration Process</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #232F3E;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Roboto', sans-serif;
+            color: white;
+        }
+
+        #slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #232F3E;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* AWS Colors */
+        .text-aws-orange {
+            color: #FF9900;
+        }
+
+        .bg-aws-orange {
+            background-color: #FF9900;
+        }
+
+        .border-aws-orange {
+            border-color: #FF9900;
+        }
+
+        .text-aws-blue {
+            color: #00A1C9;
+        }
+
+        .bg-aws-blue {
+            background-color: #00A1C9;
+        }
+
+        .border-aws-blue {
+            border-color: #00A1C9;
+        }
+
+        /* Process Flow Styles */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            gap: 20px;
+            height: 100%;
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .step-card {
+            background-color: #1A232E;
+            border: 1px solid #374151;
+            border-radius: 8px;
+            padding: 16px;
+            position: relative;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            z-index: 10;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -12px;
+            left: -12px;
+            width: 32px;
+            height: 32px;
+            background-color: #FF9900;
+            color: #1A232E;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            z-index: 20;
+        }
+
+        .step-icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        /* Technical List */
+        .tech-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            margin-top: auto;
+        }
+
+        .tech-list li {
+            font-size: 0.8rem;
+            color: #9CA3AF;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: start;
+        }
+
+        .tech-list li::before {
+            content: "•";
+            color: #FF9900;
+            margin-right: 6px;
+            font-weight: bold;
+        }
+
+        /* Grid Placement Classes */
+        .step-1 {
+            grid-column: 1;
+            grid-row: 1;
+        }
+
+        .step-2 {
+            grid-column: 2;
+            grid-row: 1;
+        }
+
+        .step-3 {
+            grid-column: 3;
+            grid-row: 1;
+        }
+
+        .step-4 {
+            grid-column: 4;
+            grid-row: 1;
+        }
+
+        /* Modified Step 5 placement: Center of row 2 */
+        .step-5 {
+            grid-column: 2 / span 2;
+            grid-row: 2;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="slide-container">
+        <!-- Header -->
+        <div class="px-16 pt-10 pb-4 border-b border-gray-700 bg-[#1A232E] flex justify-between items-center z-10">
+            <div>
+                <div class="flex items-center space-x-2 mb-1">
+                    <span class="text-aws-blue font-bold uppercase tracking-wider text-xs">Operations</span>
+                    <span class="text-gray-500">|</span>
+                    <span class="text-gray-400 text-xs uppercase tracking-wider">Onboarding</span>
+                </div>
+                <h1 class="text-4xl font-bold tracking-tight">Node Registration Process</h1>
+            </div>
+            <div class="text-right">
+                <div class="flex items-center space-x-2 text-gray-400">
+                    <i class="fa-solid fa-code-branch text-xl"></i>
+                    <span class="font-bold text-lg">nodeadm Workflow</span>
+                </div>
+            </div>
+        </div>
+        <!-- Main Content -->
+        <div class="flex-1 px-16 py-12 relative">
+            <!-- Connection Lines (Visual Background) -->
+            <!-- Top Row Horizontal: Connects 1 -> 4 -->
+            <div class="absolute top-[35%] left-[12%] w-[75%] h-1 bg-gray-700 z-0 opacity-50"></div>
+            <!-- Vertical Drop on Right: Connects 4 -> Row 2 Level -->
+            <div class="absolute top-[35%] right-[12.5%] w-1 h-[40%] bg-gray-700 z-0 opacity-50"></div>
+            <!-- Horizontal Return: Connects Right Drop -> Center (Step 5) -->
+            <div class="absolute top-[75%] right-[12.5%] w-[15%] h-1 bg-gray-700 z-0 opacity-50"></div>
+            <div class="process-grid">
+                <!-- Step 1: Install CLI -->
+                <div class="step-card border-t-4 border-t-gray-500 step-1">
+                    <div class="step-number">1</div>
+                    <div class="flex items-center justify-between">
+                        <i class="fa-solid fa-terminal step-icon text-gray-400"></i>
+                        <span class="text-xs bg-gray-800 px-2 py-1 rounded text-gray-400">Setup</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Install CLI</h3>
+                    <p class="text-xs text-aws-blue font-mono mb-3">sudo install nodeadm</p>
+                    <ul class="tech-list">
+                        <li>
+                            <p><strong>Privileges:</strong> Requires root/sudo access.</p>
+                        </li>
+                        <li>
+                            <p><strong>Action:</strong> Download Amazon EKS Hybrid Nodes CLI.</p>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Step 2: Prepare Artifacts -->
+                <div class="step-card border-t-4 border-t-aws-blue step-2">
+                    <div class="step-number bg-aws-blue text-white">2</div>
+                    <div class="flex items-center justify-between">
+                        <i class="fa-solid fa-box-open step-icon text-aws-blue"></i>
+                        <span class="text-xs bg-blue-900 bg-opacity-30 px-2 py-1 rounded text-blue-200">Artifacts</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Prepare Artifacts</h3>
+                    <p class="text-xs text-aws-blue font-mono mb-3">nodeadm install</p>
+                    <ul class="tech-list">
+                        <li>
+                            <p><strong>Downloads:</strong> Fetches Kubernetes binaries.</p>
+                        </li>
+                        <li>
+                            <p><strong>Dependencies:</strong> Installs SSM agent &amp; CNI plugins.</p>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Step 3: Configure Node -->
+                <div class="step-card border-t-4 border-t-aws-blue step-3">
+                    <div class="step-number bg-aws-blue text-white">3</div>
+                    <div class="flex items-center justify-between">
+                        <i class="fa-solid fa-file-code step-icon text-aws-blue"></i>
+                        <span class="text-xs bg-blue-900 bg-opacity-30 px-2 py-1 rounded text-blue-200">Config</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Configure Node</h3>
+                    <p class="text-xs text-aws-blue font-mono mb-3">nodeConfig.yaml</p>
+                    <ul class="tech-list">
+                        <li>
+                            <p><strong>Cluster:</strong> Define Cluster Name &amp; Region.</p>
+                        </li>
+                        <li>
+                            <p><strong>Auth:</strong> Input SSM Activation ID &amp; Code.</p>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Step 4: Initialize & Join -->
+                <div class="step-card border-t-4 border-t-aws-orange step-4">
+                    <div class="step-number">4</div>
+                    <div class="flex items-center justify-between">
+                        <i class="fa-solid fa-play-circle step-icon text-aws-orange"></i>
+                        <span
+                            class="text-xs bg-orange-900 bg-opacity-30 px-2 py-1 rounded text-orange-200">Bootstrap</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Initialize &amp; Join</h3>
+                    <p class="text-xs text-aws-orange font-mono mb-3">nodeadm init</p>
+                    <ul class="tech-list">
+                        <li>
+                            <p><strong>Bootstrap:</strong> Applies config &amp; starts services.</p>
+                        </li>
+                        <li>
+                            <p><strong>Connect:</strong> Registers with Control Plane.</p>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Step 5: Verification (Centered in Row 2) -->
+                <div class="step-card border-t-4 border-t-green-500 step-5">
+                    <div class="step-number bg-green-500 text-white">5</div>
+                    <div class="flex items-center justify-between">
+                        <i class="fa-solid fa-check-circle step-icon text-green-500"></i>
+                        <span class="text-xs bg-green-900 bg-opacity-30 px-2 py-1 rounded text-green-200">Success</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Verification</h3>
+                    <p class="text-xs text-green-400 font-mono mb-3">kubectl get nodes</p>
+                    <ul class="tech-list">
+                        <li>
+                            <p><strong>Status:</strong> Confirm node status is 'Ready'.</p>
+                        </li>
+                        <li>
+                            <p><strong>Ready:</strong> Node ready for pod scheduling.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Arrows -->
+            <!-- 1 to 2 -->
+            <i class="fa-solid fa-arrow-right absolute top-[28%] left-[23.5%] text-gray-500 text-xl z-0"></i>
+            <!-- 2 to 3 -->
+            <i class="fa-solid fa-arrow-right absolute top-[28%] left-[48.5%] text-gray-500 text-xl z-0"></i>
+            <!-- 3 to 4 -->
+            <i class="fa-solid fa-arrow-right absolute top-[28%] left-[73.5%] text-gray-500 text-xl z-0"></i>
+            <!-- 4 to 5 (Leftward arrow entering Step 5) -->
+            <i class="fa-solid fa-arrow-left absolute top-[68%] right-[25%] text-gray-500 text-xl z-0"></i>
+        </div>
+        <!-- Footer -->
+        <div
+            class="h-10 bg-[#1A232E] border-t border-gray-700 flex items-center justify-between px-16 text-gray-500 text-xs z-10">
+            <p>Node Registration Process</p>
+            <div class="flex items-center space-x-2">
+                <span class="w-2 h-2 rounded-full bg-aws-orange"></span>
+                <p>Page 07</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

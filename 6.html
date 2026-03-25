@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Prerequisites &amp; Requirements</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;family=Roboto+Mono:wght@400;500&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #232F3E;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Roboto', sans-serif;
+            color: white;
+        }
+
+        #slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #232F3E;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* AWS Colors */
+        .text-aws-orange {
+            color: #FF9900;
+        }
+
+        .bg-aws-orange {
+            background-color: #FF9900;
+        }
+
+        .border-aws-orange {
+            border-color: #FF9900;
+        }
+
+        .text-aws-blue {
+            color: #00A1C9;
+        }
+
+        .bg-aws-blue {
+            background-color: #00A1C9;
+        }
+
+        .border-aws-blue {
+            border-color: #00A1C9;
+        }
+
+        .border-l-aws-blue {
+            border-left-color: #00A1C9;
+        }
+
+        /* Grid Layout */
+        .req-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto 1fr;
+            gap: 16px;
+            height: 100%;
+        }
+
+        /* Card Styles */
+        .req-card {
+            background-color: #1A232E;
+            border: 1px solid #374151;
+            border-radius: 8px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .req-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #374151;
+        }
+
+        .req-icon {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 6px;
+            margin-right: 12px;
+            font-size: 16px;
+        }
+
+        /* Table Styles */
+        .fw-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.75rem;
+            color: #D1D5DB;
+        }
+
+        .fw-table th {
+            text-align: left;
+            padding: 8px;
+            background-color: #111827;
+            color: #9CA3AF;
+            font-weight: 500;
+            border-bottom: 1px solid #374151;
+        }
+
+        .fw-table td {
+            padding: 8px;
+            border-bottom: 1px solid #374151;
+        }
+
+        .fw-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.65rem;
+            font-weight: bold;
+            margin-right: 4px;
+            margin-bottom: 4px;
+        }
+
+        .tag-blue {
+            background-color: rgba(0, 161, 201, 0.2);
+            color: #00A1C9;
+            border: 1px solid rgba(0, 161, 201, 0.4);
+        }
+
+        .tag-orange {
+            background-color: rgba(255, 153, 0, 0.2);
+            color: #FF9900;
+            border: 1px solid rgba(255, 153, 0, 0.4);
+        }
+
+        .tag-green {
+            background-color: rgba(16, 185, 129, 0.2);
+            color: #10B981;
+            border: 1px solid rgba(16, 185, 129, 0.4);
+        }
+
+        /* List Styles */
+        .req-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .req-list li {
+            position: relative;
+            padding-left: 16px;
+            margin-bottom: 8px;
+            font-size: 0.8rem;
+            color: #D1D5DB;
+            line-height: 1.4;
+        }
+
+        .req-list li::before {
+            content: "•";
+            color: #FF9900;
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: bold;
+        }
+
+        .spec-item {
+            background-color: #111827;
+            padding: 8px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+            border-left: 3px solid #374151;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="slide-container">
+        <!-- Header -->
+        <div class="px-16 pt-10 pb-4 border-b border-gray-700 bg-[#1A232E] flex justify-between items-center z-10">
+            <div>
+                <div class="flex items-center space-x-2 mb-1">
+                    <p class="text-aws-orange font-bold uppercase tracking-wider text-xs mb-0">Foundation</p>
+                    <p class="text-gray-500 mb-0">|</p>
+                    <p class="text-gray-400 text-xs uppercase tracking-wider mb-0">Setup Requirements</p>
+                </div>
+                <h1 class="text-4xl font-bold tracking-tight m-0">Prerequisites Checklist</h1>
+            </div>
+            <div class="text-right">
+                <div class="flex items-center space-x-2 text-gray-400">
+                    <i class="fa-solid fa-clipboard-check text-xl"></i>
+                    <span class="font-bold text-lg">Readiness Guide</span>
+                </div>
+            </div>
+        </div>
+        <!-- Main Content -->
+        <div class="flex-1 p-8 overflow-hidden">
+            <div class="req-grid">
+                <!-- Left Column Top: Networking & Connectivity -->
+                <div class="req-card">
+                    <div class="req-header">
+                        <div class="req-icon text-aws-blue" style="background-color: rgba(0, 161, 201, 0.2);">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white m-0">Networking &amp; Connectivity</h3>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <div class="spec-item border-l-aws-blue">
+                                <p class="text-xs text-gray-400 font-bold mb-1 m-0">CONNECTION</p>
+                                <p class="text-sm text-white m-0">Direct Connect or Site-to-Site VPN</p>
+                            </div>
+                            <div class="spec-item border-l-aws-blue">
+                                <p class="text-xs text-gray-400 font-bold mb-1 m-0">PERFORMANCE</p>
+                                <p class="text-sm text-white m-0">&gt;100 Mbps Bandwidth</p>
+                                <p class="text-sm text-white m-0">&lt;200ms RTT Latency</p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="spec-item border-l-aws-orange">
+                                <p class="text-xs text-gray-400 font-bold mb-1 m-0">CIDR PLANNING</p>
+                                <p class="text-xs text-white mb-1 m-0">RFC 1918 or RFC 6598</p>
+                                <p class="text-[10px] text-gray-400 m-0">Must be non-overlapping with VPC</p>
+                            </div>
+                            <div class="spec-item border-l-green-500">
+                                <p class="text-xs text-gray-400 font-bold mb-1 m-0">CLUSTER CONFIG</p>
+                                <p class="text-xs text-white font-mono m-0">RemoteNodeNetwork</p>
+                                <p class="text-xs text-white font-mono m-0">RemotePodNetwork</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Column Top: OS & IAM -->
+                <div class="req-card">
+                    <div class="req-header">
+                        <div class="req-icon bg-purple-900 bg-opacity-40 text-purple-400">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white m-0">OS &amp; Identity</h3>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <h4 class="text-xs font-bold text-gray-400 uppercase mb-2 m-0">Supported OS</h4>
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="tag tag-blue">Amazon Linux 2023</span>
+                                <span class="tag tag-orange">Ubuntu 20.04/22.04</span>
+                                <span class="tag tag-green">RHEL 8/9</span>
+                            </div>
+                            <h4 class="text-xs font-bold text-gray-400 uppercase mb-2 m-0">Architecture</h4>
+                            <div class="flex gap-2">
+                                <span class="tag border border-gray-600 text-gray-300">x86_64</span>
+                                <span class="tag border border-gray-600 text-gray-300">ARM64</span>
+                            </div>
+                        </div>
+                        <div class="bg-gray-900 p-3 rounded border border-gray-700">
+                            <h4 class="text-xs font-bold text-aws-orange uppercase mb-2 m-0"><i
+                                    class="fa-solid fa-key mr-1"></i>Credential Provider</h4>
+                            <ul class="req-list">
+                                <li>
+                                    <strong class="text-white block">SSM Hybrid Activations</strong>
+                                    <span class="text-xs text-gray-500">Recommended if no PKI</span>
+                                </li>
+                                <li>
+                                    <strong class="text-white block">IAM Roles Anywhere</strong>
+                                    <span class="text-xs text-gray-500">Certificate-based auth</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Bottom Row: Firewall Rules (Spans Full Width visually via col-span-2 if needed, but here separate) -->
+                <!-- Actually let's make the bottom section span both columns for the table -->
+                <div class="req-card" style="grid-column: 1 / -1;">
+                    <div class="req-header border-none mb-2">
+                        <div class="req-icon bg-red-900 bg-opacity-30 text-red-400">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white m-0">Network Firewall Rules</h3>
+                        <div class="ml-auto text-xs text-gray-400 bg-gray-800 px-2 py-1 rounded">
+                            <i class="fa-solid fa-info-circle mr-1"></i>Ensure bidirectional traffic is permitted
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-8">
+                        <!-- Outbound Rules -->
+                        <div>
+                            <h4
+                                class="text-xs font-bold text-green-400 uppercase mb-2 border-b border-gray-700 pb-1 m-0">
+                                <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> On-Prem ➔ AWS (Outbound)
+                            </h4>
+                            <table class="fw-table">
+                                <thead>
+                                    <tr>
+                                        <th>Source</th>
+                                        <th>Destination</th>
+                                        <th>Port/Protocol</th>
+                                        <th>Purpose</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Node CIDR</td>
+                                        <td>EKS Cluster Endpoint</td>
+                                        <td class="font-mono text-aws-orange">443 (TCP)</td>
+                                        <td>Node Registration</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Node CIDR</td>
+                                        <td>AWS Services (SSM/ECR/S3)</td>
+                                        <td class="font-mono text-aws-orange">443 (TCP)</td>
+                                        <td>Artifacts &amp; Auth</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Pod CIDR</td>
+                                        <td>EKS Cluster Endpoint</td>
+                                        <td class="font-mono text-aws-orange">443 (TCP)</td>
+                                        <td>API Server Access</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!-- Inbound Rules -->
+                        <div>
+                            <h4
+                                class="text-xs font-bold text-aws-orange uppercase mb-2 border-b border-gray-700 pb-1 m-0">
+                                <i class="fa-solid fa-arrow-down-left-from-square mr-1"></i> AWS ➔ On-Prem (Inbound)
+                            </h4>
+                            <table class="fw-table">
+                                <thead>
+                                    <tr>
+                                        <th>Source</th>
+                                        <th>Destination</th>
+                                        <th>Port/Protocol</th>
+                                        <th>Purpose</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>EKS Control Plane</td>
+                                        <td>Node CIDR</td>
+                                        <td class="font-mono text-aws-orange">10250 (TCP)</td>
+                                        <td>Kubectl logs/exec</td>
+                                    </tr>
+                                    <tr>
+                                        <td>EKS Control Plane</td>
+                                        <td>Pod CIDR</td>
+                                        <td class="font-mono text-aws-blue">Webhook Ports</td>
+                                        <td>Validating Webhooks</td>
+                                    </tr>
+                                    <tr>
+                                        <td>CoreDNS (AWS)</td>
+                                        <td>Pod CIDR</td>
+                                        <td class="font-mono text-aws-blue">53 (TCP/UDP)</td>
+                                        <td>Service Discovery</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer -->
+        <div
+            class="h-10 bg-[#1A232E] border-t border-gray-700 flex items-center justify-between px-16 text-gray-500 text-xs z-10">
+            <p class="m-0">Prerequisites &amp; Requirements</p>
+            <div class="flex items-center space-x-2">
+                <span class="w-2 h-2 rounded-full bg-aws-orange"></span>
+                <p class="m-0">Page 06</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

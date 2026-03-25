@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Thank You &amp; Questions</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #232F3E;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Roboto', sans-serif;
+            color: white;
+        }
+
+        #slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #232F3E;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* AWS Colors */
+        .text-aws-orange {
+            color: #FF9900;
+        }
+
+        .bg-aws-orange {
+            background-color: #FF9900;
+        }
+
+        .border-aws-orange {
+            border-color: #FF9900;
+        }
+
+        .text-aws-blue {
+            color: #00A1C9;
+        }
+
+        .bg-aws-blue {
+            background-color: #00A1C9;
+        }
+
+        .border-aws-blue {
+            border-color: #00A1C9;
+        }
+
+        /* Decorative Elements */
+        .bg-circle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.05;
+            z-index: 0;
+        }
+
+        .circle-1 {
+            width: 600px;
+            height: 600px;
+            background-color: #FF9900;
+            top: -200px;
+            right: -100px;
+        }
+
+        .circle-2 {
+            width: 400px;
+            height: 400px;
+            background-color: #00A1C9;
+            bottom: -100px;
+            left: -100px;
+        }
+
+        /* Card Styles for Contact Info */
+        .contact-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 24px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            width: 280px;
+            text-align: center;
+        }
+
+        .contact-card:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+            border-color: #FF9900;
+        }
+
+        .icon-circle {
+            width: 60px;
+            height: 60px;
+            background-color: #1A232E;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            font-size: 24px;
+            border: 2px solid #374151;
+        }
+
+        .contact-card:hover .icon-circle {
+            border-color: #FF9900;
+            color: #FF9900;
+        }
+
+        /* Typography */
+        h1 {
+            text-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .divider-line {
+            height: 4px;
+            width: 100px;
+            margin: 20px auto;
+            background-color: #FF9900;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="slide-container">
+        <!-- Background Elements -->
+        <div class="bg-circle circle-1"></div>
+        <div class="bg-circle circle-2"></div>
+        <!-- Main Content (Centered) -->
+        <div class="flex-1 flex flex-col justify-center items-center z-10 relative">
+            <!-- Main Headline Section -->
+            <div class="text-center mb-16">
+                <!-- Icon -->
+                <div class="mb-6 text-aws-orange text-6xl">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                </div>
+                <!-- Headline -->
+                <h1 class="text-8xl font-black tracking-tight text-white mb-2">Thank You</h1>
+                <!-- Stylized Divider -->
+                <div class="flex justify-center space-x-2 my-6">
+                    <div class="h-2 w-16 bg-aws-orange rounded-full"></div>
+                    <div class="h-2 w-4 bg-aws-blue rounded-full"></div>
+                    <div class="h-2 w-4 bg-gray-500 rounded-full"></div>
+                </div>
+                <!-- Subheadline / Call to Action -->
+                <div class="flex items-center justify-center space-x-4">
+                    <h2 class="text-5xl font-bold text-aws-blue">Questions?</h2>
+                </div>
+                <p class="text-gray-400 mt-4 text-xl font-light">Let's discuss your hybrid cloud strategy.</p>
+            </div>
+            <!-- Contact / Links Grid -->
+            <div class="grid grid-cols-3 gap-8 mt-4">
+                <!-- Documentation -->
+                <div class="contact-card group">
+                    <div class="icon-circle text-gray-400 group-hover:text-aws-orange transition-colors">
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Documentation</h3>
+                    <p class="text-sm text-gray-400">docs.aws.amazon.com/eks</p>
+                </div>
+                <!-- Connect -->
+                <div class="contact-card group">
+                    <div class="icon-circle text-gray-400 group-hover:text-aws-blue transition-colors">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Connect</h3>
+                    <p class="text-sm text-gray-400">linkedin.com/in/presenter</p>
+                </div>
+                <!-- Source Code -->
+                <div class="contact-card group">
+                    <div class="icon-circle text-gray-400 group-hover:text-green-500 transition-colors">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1">Source</h3>
+                    <p class="text-sm text-gray-400">github.com/org/eks-hybrid</p>
+                </div>
+            </div>
+        </div>
+        <!-- Footer -->
+        <div
+            class="h-10 bg-[#1A232E] border-t border-gray-700 flex items-center justify-between px-16 text-gray-500 text-xs z-10">
+            <p class="m-0">Kubernetes for Hybrid Cloud Environments</p>
+            <div class="flex items-center space-x-2">
+                <span class="w-2 h-2 rounded-full bg-aws-orange"></span>
+                <p class="m-0">Page 10</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

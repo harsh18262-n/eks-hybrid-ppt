@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Kubernetes for Hybrid Cloud Environments</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&amp;family=Open+Sans:wght@400;600&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        #slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            overflow: hidden;
+            background-color: #232F3E;
+            /* AWS Dark Blue */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .aws-orange {
+            color: #FF9900;
+        }
+
+        .aws-blue-light {
+            color: #00A1C9;
+        }
+
+        .bg-aws-orange {
+            background-color: #FF9900;
+        }
+
+        /* Custom geometric pattern */
+        .hex-pattern {
+            position: absolute;
+            right: -100px;
+            top: -50px;
+            opacity: 0.1;
+            color: #ffffff;
+            font-size: 800px;
+            transform: rotate(15deg);
+        }
+
+        .grid-lines {
+            background-image: linear-gradient(#374558 1px, transparent 1px),
+                linear-gradient(90deg, #374558 1px, transparent 1px);
+            background-size: 40px 40px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            opacity: 0.1;
+            z-index: 0;
+        }
+    </style>
+</head>
+
+<body style="">
+    <div class="font-roboto text-white flex flex-col" id="slide-container">
+        <!-- Background Elements -->
+        <div class="grid-lines"></div>
+        <i class="fa-solid fa-cloud hex-pattern z-0"></i>
+        <!-- Decoration Line Top -->
+        <div class="absolute top-0 left-0 w-full h-2 bg-aws-orange z-10"></div>
+        <!-- Main Content Area -->
+        <div class="flex-1 flex flex-col justify-center px-24 z-10 relative">
+            <!-- Category Tag -->
+            <div class="flex items-center space-x-3 mb-6">
+                <span
+                    class="bg-aws-orange text-gray-900 px-3 py-1 rounded-sm text-sm font-bold tracking-wider uppercase">
+                    Architecture Strategy
+                </span>
+                <span class="text-gray-400 text-sm tracking-wider uppercase border-l border-gray-600 pl-3">
+                    Infrastructure Engineering
+                </span>
+            </div>
+            <!-- Title -->
+            <h1 class="text-7xl font-black leading-tight mb-6 tracking-tight">
+                Kubernetes for <br>
+                <span class="aws-blue-light">Hybrid Cloud</span> Environments
+            </h1>
+            <!-- Orange Accent Line -->
+            <div class="w-24 h-2 bg-aws-orange mb-8"></div>
+            <!-- Subtitle -->
+            <p class="text-2xl text-gray-300 font-light max-w-3xl leading-relaxed">
+                A comprehensive guide to scaling Amazon EKS Hybrid workloads, networking, and infrastructure across 40+
+                geographically distributed data centers.
+            </p>
+        </div>
+        <!-- Footer / Presenter Info -->
+        <div class="h-32 bg-[#1A232E] z-10 w-full px-24 flex items-center justify-between border-t border-gray-700">
+            <div class="flex items-center space-x-6">
+                <div
+                    class="w-12 h-12 rounded-full bg-gray-700 flex items-center justify-center text-aws-orange text-xl">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div>
+                    <p class="text-lg font-bold text-white">Harshwardhan Mehrotra</p>
+                    <p class="text-sm text-gray-400">SRE at One2N</p>
+                </div>
+            </div>
+            <div class="flex flex-col items-end">
+                <p class="text-aws-orange font-mono text-lg font-bold"><br></p>
+                <div class="flex items-center space-x-2 mt-1 text-gray-500 text-sm">
+                    <p><br></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

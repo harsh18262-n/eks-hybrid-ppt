@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>EKS Hybrid Architecture</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #232F3E;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Roboto', sans-serif;
+            color: white;
+        }
+
+        #slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #232F3E;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Color Utilities */
+        .bg-aws-dark {
+            background-color: #232F3E;
+        }
+
+        .bg-aws-darker {
+            background-color: #1A232E;
+        }
+
+        .text-aws-orange {
+            color: #FF9900;
+        }
+
+        .bg-aws-orange {
+            background-color: #FF9900;
+        }
+
+        .border-aws-orange {
+            border-color: #FF9900;
+        }
+
+        .text-aws-blue {
+            color: #00A1C9;
+        }
+
+        .bg-aws-blue {
+            background-color: #00A1C9;
+        }
+
+        .border-aws-blue {
+            border-color: #00A1C9;
+        }
+
+        /* Callout Cards */
+        .callout-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-left: 3px solid #00A1C9;
+            padding: 12px;
+            margin-bottom: 0;
+            /* Managed by space-y */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body style="">
+    <div id="slide-container">
+        <!-- Header -->
+        <div class="px-16 pt-10 pb-4 border-b border-gray-700 bg-aws-darker flex justify-between items-center z-10">
+            <div>
+                <div class="flex items-center space-x-2 mb-1">
+                    <span class="text-aws-orange font-bold uppercase tracking-wider text-xs">Architecture</span>
+                    <span class="text-gray-500">|</span>
+                    <span class="text-gray-400 text-xs uppercase tracking-wider">High-Level Overview</span>
+                </div>
+                <h1 class="text-4xl font-bold tracking-tight">EKS Hybrid Architecture</h1>
+            </div>
+            <div class="text-right">
+                <div class="flex items-center space-x-2 text-aws-blue">
+                    <i class="fa-brands fa-aws text-2xl"></i>
+                    <span class="font-bold text-xl">Amazon EKS</span>
+                </div>
+            </div>
+        </div>
+        <!-- Main Content -->
+        <div class="flex flex-1 p-8 space-x-8 relative overflow-hidden">
+            <!-- Left Column: Diagram Placeholder (65%) -->
+            <div class="w-2/3 flex flex-col">
+                <div
+                    class="flex-1 bg-gray-900 bg-opacity-50 rounded-xl border-2 border-dashed border-gray-600 flex flex-col items-center justify-center p-8 group transition-colors hover:border-aws-blue relative">
+                    <div class="absolute inset-0 bg-gray-800 opacity-20 rounded-xl"></div>
+                    <div class="relative z-10 flex flex-col items-center">
+
+                        <h3 class="text-2xl font-bold text-gray-300 mb-2">
+                            <meta charset="utf-8">
+                            <h3 class="text-2xl font-bold text-gray-300 mb-2" style="
+    box-sizing: border-box;
+    border-width: 0px;
+    border-style: solid;
+    border-color: rgb(229, 231, 235);
+    --tw-border-opacity: 1;
+    --tw-shadow: 0 0 #0000;
+    --tw-ring-inset: ;
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-color: rgba(59, 130, 246, 0.5);
+    --tw-ring-offset-shadow: 0 0 #0000;
+    --tw-ring-shadow: 0 0 #0000;
+    margin: 0px 0px 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 2rem;
+    --tw-text-opacity: 1;
+    color: rgb(209, 213, 219);
+    font-family: Roboto, sans-serif;
+    font-style: normal;
+    font-variant-ligatures: normal;
+    font-variant-caps: normal;
+    letter-spacing: normal;
+    orphans: 2;
+    text-align: start;
+    text-indent: 0px;
+    text-transform: none;
+    widows: 2;
+    word-spacing: 0px;
+    -webkit-text-stroke-width: 0px;
+    white-space: normal;
+    background-color: rgba(17, 24, 39, 0.5);
+    text-decoration-thickness: initial;
+    text-decoration-style: initial;
+    text-decoration-color: initial;
+  ">
+                                <img src="https://page.gensparksite.com/get_upload_url/ebc87f65f63003396a50a789a17cfe17781fde6569ba9edb5d1a6db422c68b75/default/f62685d7-a0cf-4067-a24c-3beea328a506"
+                                    alt="Uploaded Image" id="inserted-img-1774469308278-bhxbfc"
+                                    data-height-listener-added="true" style="
+      box-sizing: border-box;
+      border-width: 0px;
+      border-style: solid;
+      border-color: rgb(229, 231, 235);
+      --tw-border-opacity: 1;
+      --tw-shadow: 0 0 #0000;
+      --tw-ring-inset: ;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-color: rgba(59, 130, 246, 0.5);
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-ring-shadow: 0 0 #0000;
+      display: block;
+      vertical-align: middle;
+      max-width: 100%;
+      height: auto;
+      font-size: 0.875rem;
+      color: rgb(156, 163, 175);
+      text-align: center;
+    ">
+                            </h3>
+                            <br>
+                        </h3>
+
+                    </div>
+                </div>
+            </div>
+            <!-- Right Column: Core Components (35%) -->
+            <div class="w-1/3 flex flex-col h-full pb-2">
+                <h3 class="text-lg font-bold text-white px-1 mb-3">Core Components</h3>
+                <div class="flex-1 flex flex-col space-y-4">
+                    <!-- Component 1: Control Plane -->
+                    <div class="callout-card flex-1" style="border-left-color: #FF9900;">
+                        <h4 class="font-bold text-aws-orange text-sm mb-1"><i class="fa-brands fa-aws mr-2"></i>Control
+                            Plane</h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            The EKS control plane runs entirely within the AWS Cloud managed VPC. It handles the API
+                            server, etcd, and controller manager, abstracting operational overhead from the user.
+                        </p>
+                    </div>
+                    <!-- Component 2: Connectivity -->
+                    <div class="callout-card flex-1" style="border-left-color: #00A1C9;">
+                        <h4 class="font-bold text-aws-blue text-sm mb-1"><i
+                                class="fa-solid fa-network-wired mr-2"></i>Connectivity</h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Hybrid nodes require stable private connectivity to the AWS VPC via <strong>AWS Direct
+                                Connect</strong> or <strong>Site-to-Site VPN</strong>. Traffic typically flows securely
+                            through a Transit Gateway (TGW) to reach the cluster endpoint.
+                        </p>
+                    </div>
+                    <!-- Component 3: CNI & Routing -->
+                    <div class="callout-card flex-1" style="border-left-color: #A855F7;">
+                        <h4 class="font-bold text-purple-400 text-sm mb-1"><i class="fa-solid fa-sitemap mr-2"></i>CNI
+                            &amp; Routing</h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            Cilium CNI manages pod networking on hybrid nodes. It supports <strong>BGP</strong> for
+                            routable pod IPs (recommended for full feature parity) or <strong>NAT</strong> for
+                            non-routable setups depending on infrastructure constraints.
+                        </p>
+                    </div>
+                </div>
+                <!-- Doc Link -->
+
+            </div>
+        </div>
+        <!-- Footer -->
+        <div
+            class="h-10 bg-aws-darker border-t border-gray-700 flex items-center justify-between px-16 text-gray-500 text-xs z-10">
+            <p>EKS Hybrid Architecture</p>
+            <div class="flex items-center space-x-2">
+                <span class="w-2 h-2 rounded-full bg-aws-orange"></span>
+                <p>Page 04</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
